@@ -1,6 +1,6 @@
 {
   "name": "hyperdeck-emu",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A Blackmagic HyperDeck emulator written in Node.js. Handles play, stop, and multi-clip commands, and lets you run your own code on play and stop for fully custom ATEM macros.",
   "main": "index.js",
   "bin": {
