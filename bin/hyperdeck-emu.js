@@ -25,9 +25,9 @@ for (let i = 0; i < args.length; i++) {
         case '-h':
             console.log(`Usage: hyperdeck-emu [options]
 
-  --port <n>            TCP port to listen on (default 9993)
+  --port <n>            TCP port to listen on (default 9993) (DO NOT CHANGE)
   --host <addr>         Address to bind (default 0.0.0.0)
-  --model <name>        Model name reported to clients (default "HyperDeck Studio HD Mini")
+  --model <name>        Model name reported to clients (default "My Emulated Hyperdeck")
   --clips <a,b,c>       Comma-separated clip names (default "Clip 1")
   --video-format <fmt>  Video format reported to clients (default 1080p2997)
   --play-url <url>      URL requested on PLAY
