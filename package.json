@@ -1,0 +1,29 @@
+{
+  "name": "hyperdeck-emu",
+  "version": "1.0.0",
+  "description": "Blackmagic HyperDeck emulator. Handle play, stop, goto and any other command yourself, with multi-clip support.",
+  "main": "index.js",
+  "bin": {
+    "hyperdeck-emu": "bin/hyperdeck-emu.js"
+  },
+  "files": [
+    "index.js",
+    "bin/",
+    "examples/"
+  ],
+  "scripts": {
+    "start": "node bin/hyperdeck-emu.js"
+  },
+  "keywords": [
+    "hyperdeck",
+    "blackmagic",
+    "atem",
+    "switcher",
+    "broadcast"
+  ],
+  "author": "Ben Kim",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  }
+}
